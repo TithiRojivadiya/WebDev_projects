@@ -1,0 +1,61 @@
+body{
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 4%, rgba(9, 9, 121, 1) 45%, rgba(0, 212, 255, 1) 93%);
+}
+
+form{
+    background-color: white;
+    width: 50%;
+    display: inline;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.container{
+    background-color: white;
+    width: 40%;
+    margin: 0 auto;
+    margin-top: 60px;
+    border-radius: 25px;
+}
+
+div{
+    text-align: center;
+    padding: 15px;
+}
+
+h1{
+    color: blue;
+}
+
+input{
+    width: 70%;
+    height: 50px;
+    padding: 5px;
+    padding-left: 30px;
+    font-size: 16px;
+    border-radius: 25px;
+    border: none;
+    background-color: rgb(223, 221, 221);
+    color: rgb(91, 89, 89);
+}
+
+button{
+    width: 45%;
+    font-size: 16px;
+    padding: 5px;
+    height: 50px;
+    color: white;
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 4%, rgba(9, 9, 121, 1) 45%, rgba(0, 212, 255, 1) 93%);
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(33, 66, 213);
+}
+
